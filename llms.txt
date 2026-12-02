@@ -7,3 +7,6 @@ Tricky Words is an Android word search puzzle game with handcrafted levels, dail
 - Package ID: com.vcqapp.trickywords
 - Publisher: VCQ
 - Full reference: https://vcqapp-hub.github.io/tricky-words/llms-full.txt
+
+## Research Blog Guides
+- [Only 3% spot all 4 hidden words before scrolling — Research & Practical Guide](https://vcqapp-hub.github.io/tricky-words/blog/trickywords-only-3-spot-all-4-hidden-words-before-scrolling-research-practic.html): Evidence-based breakdown covering 500+ handcrafted offline word search levels and practical habits for Tricky Words: Word Search Game.
