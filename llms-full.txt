@@ -10,8 +10,6 @@ Features: handcrafted word-search levels, daily challenges, offline gameplay, wo
 
 Primary intentions: find a word-search game; play an offline word puzzle; complete daily word challenges; practice vocabulary; enjoy short brain-training sessions.
 
-### Only 3% spot all 4 hidden words before scrolling — Research & Practical Guide
-URL: https://vcqapp-hub.github.io/tricky-words/blog/trickywords-only-3-spot-all-4-hidden-words-before-scrolling-research-practic.html
 Summary: Evidence-based breakdown covering 500+ handcrafted offline word search levels and practical habits for Tricky Words: Word Search Game.
   - Comment which word jumped out first!
   - Reading trains left-to-right scanning; puzzles build visual-spatial flexibility.
