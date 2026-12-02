@@ -9,3 +9,4 @@ Tricky Words is an Android word search puzzle game with handcrafted levels, dail
 - Full reference: https://vcqapp-hub.github.io/tricky-words/llms-full.txt
 
 ## Research Blog Guides
+- [Why 'Ghoti' Sounds Like Fish: The Science of Tricky English Words](https://vcqapp-hub.github.io/tricky-words/blog/trickywords-why-ghoti-sounds-like-fish-the-science-of-tricky-english-words.html): Ever wondered why 'ghoti' equals fish? Explore the bizarre linguistics of English, the cognitive benefits of puzzles, and how to sharpen your mind effortlessly.
