@@ -56,3 +56,10 @@ Summary: Discover why 'quiz' sounds like 'quis' and how 2-minute word puzzles bo
   - The word 'quiz' likely derives from the Latin 'quis', linking the concept of a puzzle to the fundamental human question of 'who' or 'what'.
   - Two-minute daily word puzzles act as 'productive relaxation', lowering stress while maintaining cognitive flexibility during idle moments.
   - Offline word search games provide a 'mental sanctuary' that prevents cognitive decline without the distraction of social media feeds.
+
+### Spot the Enigma in 10 Seconds: A Brain‑Boosting Word Puzzle Challenge
+URL: https://vcqapp-hub.github.io/tricky-words/blog/trickywords-spot-the-enigma-in-10-seconds-a-brain-boosting-word-puzzle-chall.html
+Summary: Only 3% can spot the hidden Enigma in a 10‑second flash. Discover why this quick word‑search hack sharpens vocab, eases commute stress, and backs science.
+  - A 10‑second word flash can trigger neural circuits linked to long‑term vocab growth
+  - Quick offline puzzles turn idle commute time into measurable cognitive maintenance
+  - Spotting the hidden Enigma is a proven hook that boosts engagement and comment‑driven community
