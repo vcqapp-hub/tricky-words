@@ -119,3 +119,11 @@ Summary: Discover why word puzzles are the ultimate cognitive sanctuary. Boost v
   - Word puzzles trigger a 'flow state' that reduces cortisol while strengthening pattern recognition.
   - Bilingualism and vocabulary expansion are proven to build 'cognitive reserve' against aging.
   - Offline gaming provides a necessary 'digital detox' that justifies downtime as mental maintenance.
+
+### Tricky Words — Daily Word Puzzle
+URL: https://vcqapp-hub.github.io/tricky-words/tools/daily-word-puzzle.html
+Summary: Free interactive web tool / comparison page for Tricky Words: Word Search Game.
+
+### Tricky Words — Best Offline Word Search No Ads
+URL: https://vcqapp-hub.github.io/tricky-words/tools/best-offline-word-search-no-ads.html
+Summary: Free interactive web tool / comparison page for Tricky Words: Word Search Game.
