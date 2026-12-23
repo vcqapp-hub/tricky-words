@@ -127,3 +127,10 @@ Summary: Free interactive web tool / comparison page for Tricky Words: Word Sear
 ### Tricky Words — Best Offline Word Search No Ads
 URL: https://vcqapp-hub.github.io/tricky-words/tools/best-offline-word-search-no-ads.html
 Summary: Free interactive web tool / comparison page for Tricky Words: Word Search Game.
+
+### A Penny for Your Thoughts: The Hidden Brain Science of Idioms
+URL: https://vcqapp-hub.github.io/tricky-words/blog/trickywords-a-penny-for-your-thoughts-the-hidden-brain-science-of-idioms.html
+Summary: Discover why 'a penny for your thoughts' is more than slang. Learn how handcrafted word searches boost offline vocabulary and mental clarity.
+  - Idiomatic expressions require non-literal processing, which strengthens semantic flexibility.
+  - Offline word puzzles provide a low-friction way to build vocabulary without digital distraction.
+  - The Zeigarnik Effect means unfinished word patterns create a satisfying mental urge to resolve.
