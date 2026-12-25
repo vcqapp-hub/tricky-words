@@ -141,3 +141,10 @@ Summary: Stop mindless scrolling. Discover how the Zeigarnik Effect turns tricky
   - Incomplete patterns create cognitive tension that your brain is biologically driven to resolve.
   - Offline, ad-free word play acts as a 'mental sanctuary' rather than a source of digital fatigue.
   - Building vocabulary through structured, handcrafted puzzles prevents cognitive stagnation more effectively than passive reading.
+
+### Swap Doomscrolling for a 5‑Minute Relaxing Word Search Sanctuary
+URL: https://vcqapp-hub.github.io/tricky-words/blog/trickywords-swap-doomscrolling-for-a-5-minute-relaxing-word-search-sanctuary.html
+Summary: Discover how a 5‑minute offline word search can replace endless scrolling, boost cognitive reserve, and turn any quiet moment into a calming brain‑training ritual.
+  - A short, ad‑free word search fuels cognitive reserve without adding stress.
+  - Offline puzzles let you train anywhere—on a plane, a train, or a cozy couch.
+  - Built‑in definitions turn every solved word into a mini‑vocabulary lesson.
